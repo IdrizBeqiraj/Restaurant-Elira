@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Galeria - Restorant Elira</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="stylesheet" href="css/ai.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">El</div>
+                <div class="logo-text">Restorant <span>Elira</span></div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Kryefaqja</a>
+                <a href="about.html">Rreth Nesh</a>
+                <a href="menu.html">Menyja</a>
+                <a href="gallery.html" class="active">Galeria</a>
+                <a href="reservation.html">Rezervim</a>
+                <a href="contact.html">Kontakti</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Gallery Hero Section -->
+    <section class="gallery-hero">
+        <div class="container">
+            <h1>Galeria Jonë</h1>
+            <p>Shikoni hapësirën tonë dhe pjatat tona të shijshme</p>
+        </div>
+    </section>
+
+    <section class="section gallery-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pamje nga Restoranti</h2>
+                <p>Hapësira jonë dhe produktet që përgatisim</p>
+            </div>
+
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th"></i>
+                    Të Gjitha
+                </button>
+                <button class="filter-btn" data-filter="restaurant">
+                    <i class="fas fa-building"></i>
+                    Restoranti
+                </button>
+                <button class="filter-btn" data-filter="food">
+                    <i class="fas fa-utensils"></i>
+                    Ushqimi
+                </button>
+                <button class="filter-btn" data-filter="events">
+                    <i class="fas fa-calendar-alt"></i>
+                    Evente
+                </button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="restaurant">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Hapësira e brendshme e restorantit">
+                    <div class="gallery-item-overlay">
+                        <div class="overlay-content">
+                            <h3>Hapësira e Brendshme</h3>
+                            <p>Ambienti i rehatshëm dhe modern</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="restaurant">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1374&q=80" alt="Zona e jashtme e restorantit">
+                    <div class="gallery-item-overlay">
+                        <div class="overlay-content">
+                            <h3>Zona e Jashtme</h3>
+                            <p>Tarraca me pamje të bukur</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1374&q=80" alt="Tavë Suharekë">
+                    <div class="gallery-item-overlay">
+                        <div class="overlay-content">
+                            <h3>Tavë</h3>
+                            <p>Specialiteti ynë kryesor</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="food">
+                    <img src="images/Pite me spinaq.jpeg" alt="Pite me spinaq">
+                    <div class="gallery-item-overlay">
+                        <div class="overlay-content">
+                            <h3>Pite me Spinaq</h3>
+                            <p>Pite tradicionale e bërë në shtëpi</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1554679665-f5537f187268?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Ëmbëlsira tradicionale">
+                    <div class="gallery-item-overlay">
+                        <div class="overlay-content">
+                            <h3>Ëmbëlsira Tradicionale</h3>
+                            <p>Bakllava dhe trileçe</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Flija tradicionale">
+                    <div class="gallery-item-overlay">
+                        <div class="overlay-content">
+                            <h3>Jani me Fasule</h3>
+                            <p>Pjatë tradicionale e veriut të Kosovës</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80" alt="Dasma në restorant">
+                    <div class="gallery-item-overlay">
+                        <div class="overlay-content">
+                            <h3>Dasma</h3>
+                            <p>Organizim i dasmave private</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1532634922-8fe0b757fb13?ixlib=rb-4.0.3&auto=format&fit=crop&w=1472&q=80" alt="Takime biznesi">
+                    <div class="gallery-item-overlay">
+                        <div class="overlay-content">
+                            <h3>Takime Biznesi</h3>
+                            <p>Hapësirë për konferenca dhe takime</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <img src="" id="lightbox-img" alt="">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+            <button class="lightbox-close" id="lightbox-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="lightbox-nav lightbox-prev" id="lightbox-prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="lightbox-nav lightbox-next" id="lightbox-next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Restorant Elira</h3>
+                    <p>Shijoni kuzhinën tradicionale të Suharekës në një ambient të rehatshëm dhe mikpritës.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Lidhje të Shpejta</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Kryefaqja</a></li>
+                        <li><a href="about.html">Rreth Nesh</a></li>
+                        <li><a href="menu.html">Menyja</a></li>
+                        <li><a href="gallery.html">Galeria</a></li>
+                        <li><a href="reservation.html">Rezervim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Orari i Hapur</h3>
+                    <ul class="footer-links">
+                        <li>E Hënë - E Enjte: 10:00 - 23:00</li>
+                        <li>E Premte - E Shtunë: 10:00 - 23:00</li>
+                        <li>E Diel: 10:00 - 23:00</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Lajmet e Fundit</h3>
+                    <p>Abonohuni në newsletter-in tonë për të marrë oferta ekskluzive dhe lajme të reja.</p>
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Emaili juaj" required>
+                        </div>
+                        <button type="submit" class="btn">Abonohu</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                 <p style="font-size: 20px;">Restorant Elira @<script>document.write(new Date().getFullYear())</script></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-robot"></i>
+            <div class="notification">AI</div>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h3>Asistenti Virtual i Elira</h3>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+
+                <div class="message bot-message">
+                    Pershendetje! Une jam asistenti virtual i Restorantit Elira. Si mund t'ju ndihmoj sot?
+                    <div class="quick-replies">
+                        <div class="quick-reply" data-reply="Orari i hapur">Orari i hapur</div>
+                        <div class="quick-reply" data-reply="Menyja">Menyja</div>
+                        <div class="quick-reply" data-reply="Rezervim">Rezervim</div>
+                        <div class="quick-reply" data-reply="Lokacioni">Lokacioni</div>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Shkruani mesazhin tuaj...">
+                <button id="chatbotSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+    <!-- End of AI-->
+    <script src="js/script.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/ai.js"></script>
+
+</body>
+</html>

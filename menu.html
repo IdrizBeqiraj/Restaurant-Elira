@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menyja - Restorant Elira</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/ai.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">EL</div>
+                <div class="logo-text">Restorant <span>Elira</span></div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Kryefaqja</a>
+                <a href="about.html">Rreth Nesh</a>
+                <a href="menu.html" class="active">Menyja</a>
+                <a href="gallery.html">Galeria</a>
+                <a href="reservation.html">Rezervim</a>
+                <a href="contact.html">Kontakti</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Menu Hero Section -->
+    <section class="menu-hero">
+        <div class="container">
+            <h1>Menyja Jonë</h1>
+            <p>Shijoni shijet autentike të kuzhinës tradicionale të Suharekës</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu" id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pjatat Tona</h2>
+                <p>Përzgjedhje e pasur e specialiteteve tradicionale dhe moderne</p>
+            </div>
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">
+                    <i class="fas fa-utensils"></i>
+                    Të Gjitha
+                </button>
+                <button class="category-btn" data-category="appetizers">
+                    <i class="fas fa-leaf"></i>
+                    Pjesët e Para
+                </button>
+                <button class="category-btn" data-category="main-courses">
+                    <i class="fas fa-drumstick-bite"></i>
+                    Pjatat Kryesore
+                </button>
+                <button class="category-btn" data-category="desserts">
+                    <i class="fas fa-ice-cream"></i>
+                    Ëmbëlsira
+                </button>
+                <button class="category-btn" data-category="drinks">
+                    <i class="fas fa-wine-glass-alt"></i>
+                    Pije
+                </button>
+            </div>
+            <div class="menu-items" id="menuItems">
+                <!-- Menu items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="section special-offers">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ofertat Speciale</h2>
+                <p>Përfitoni nga ofertat tona ekskluzive</p>
+            </div>
+
+            <div class="offers-container">
+                <div class="offer-card">
+                    <div class="offer-badge">-20%</div>
+                    <div class="offer-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Menu Familjare</h3>
+                        <p>Për 4 persona - shijoni një vakt të plotë me specialitete tona më të mira</p>
+                        <div class="offer-features">
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Pjesët e para
+                            </div>
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Pjata kryesore
+                            </div>
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Ëmbëlsirë tradicionale
+                            </div>
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Pije freskuese
+                            </div>
+                        </div>
+                        <div class="offer-price">
+                            <span class="old-price">€40</span>
+                            <span class="new-price">€32</span>
+                        </div>
+                        <button class="offer-cta">Rezervo Tani</button>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-badge">-15%</div>
+                    <div class="offer-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Dreka e Ditës</h3>
+                        <p>Nga e hëna deri të premten - zgjidhni midis opsioneve të shijshme</p>
+                        <div class="offer-features">
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Supë ose sallatë
+                            </div>
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Pjatë kryesore ditorë
+                            </div>
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Buka e freskët
+                            </div>
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Pije e përfshirë
+                            </div>
+                        </div>
+                        <div class="offer-price">
+                            <span class="old-price">€12</span>
+                            <span class="new-price">€10.20</span>
+                        </div>
+                        <button class="offer-cta">Shiko Menunë</button>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-badge">-10%</div>
+                    <div class="offer-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Takim Romantik</h3>
+                        <p>Për 2 persona - një mbrëmje e paharrueshme në ambient romantik</p>
+                        <div class="offer-features">
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Verë lokale
+                            </div>
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Specialitete çifti
+                            </div>
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Dessert speciale
+                            </div>
+                            <div class="offer-feature">
+                                <i class="fas fa-check"></i>
+                                Ambient privat
+                            </div>
+                        </div>
+                        <div class="offer-price">
+                            <span class="old-price">€50</span>
+                            <span class="new-price">€45</span>
+                        </div>
+                        <button class="offer-cta">Rezervo Takim</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Restorant Elira</h3>
+                    <p>Shijoni kuzhinën tradicionale të Suharekës në një ambient të rehatshëm dhe mikpritës.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Lidhje të Shpejta</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Kryefaqja</a></li>
+                        <li><a href="about.html">Rreth Nesh</a></li>
+                        <li><a href="menu.html">Menyja</a></li>
+                        <li><a href="gallery.html">Galeria</a></li>
+                        <li><a href="reservation.html">Rezervim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Orari i Hapur</h3>
+                    <ul class="footer-links">
+                        <li>E Hënë - E Enjte: 10:00 - 23:00</li>
+                        <li>E Premte - E Shtunë: 10:00 - 23:00</li>
+                        <li>E Diel: 10:00 - 23:00</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Lajmet e Fundit</h3>
+                    <p>Abonohuni në newsletter-in tonë për të marrë oferta ekskluzive dhe lajme të reja.</p>
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Emaili juaj" required>
+                        </div>
+                        <button type="submit" class="btn">Abonohu</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                 <p style="font-size: 20px;">Restorant Elira @<script>document.write(new Date().getFullYear())</script></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-robot"></i>
+            <div class="notification">AI</div>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h3>Asistenti Virtual i Elira</h3>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    Pershendetje! Une jam asistenti virtual i Restorantit Elira. Si mund t'ju ndihmoj sot?
+                    <div class="quick-replies">
+                        <div class="quick-reply" data-reply="Orari i hapur">Orari i hapur</div>
+                        <div class="quick-reply" data-reply="Menyja">Menyja</div>
+                        <div class="quick-reply" data-reply="Rezervim">Rezervim</div>
+                        <div class="quick-reply" data-reply="Lokacioni">Lokacioni</div>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Shkruani mesazhin tuaj...">
+                <button id="chatbotSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- End of AI -->
+
+    <script src="js/script.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/ai.js"></script>
+</body>
+</html>

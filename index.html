@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restorant Elira - Kuzhine Tradicionale</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ai.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">EL</div>
+                <div class="logo-text">Restorant <span>Elira</span></div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Kryefaqja</a>
+                <a href="about.html">Rreth Nesh</a>
+                <a href="menu.html">Menyja</a>
+                <a href="gallery.html">Galeria</a>
+                <a href="reservation.html">Rezervim</a>
+                <a href="contact.html">Kontakti</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Shije Autentike e Kuzhines Tradicionale</h1>
+            <p>Pervojeni shijen e vertete te Restorant Elira ne nje ambient te rehatshem dhe mikprites. Ne perdorim vetem perberes te fresket dhe receta tradicionale per te krijuar nje eksperience te paharrueshme.</p>
+            <div class="hero-btns">
+                <a href="reservation.html" class="btn">Rezervo Tavoline</a>
+                <a href="menu.html" class="btn btn-outline">Shiko Menune</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Rreth nesh">
+                </div>
+                <div class="about-text">
+                    <h2>Historia Jone</h2>
+                    <p>Restorant Elira u themelua ne vitin 2005 me nje vizion te thjeshte: te sjelle shijen e vertete te kuzhines tradicionale te Suharekes ne nje ambient modern dhe mikprites. Per me shume se 15 vjet, ne kemi sherbyer kliente te kenaqur me gatime te pergatitura me dashuri dhe kujdes.</p>
+                    <p>Ekipi yne perbehet nga kuzhiniere me pervoje me shume se 20 vjet ne kuzhinen tradicionale, te cilet perdorin vetem perberes te fresket dhe receta te kaluara brez pas brezi.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div>
+                                <h4>Gatime Tradicionale</h4>
+                                <p>Receta te vjetra mbi 100 vjeçare</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div>
+                                <h4>Perberes te Fresket</h4>
+                                <p>Produkte lokale dhe sezonale</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div>
+                                <h4>Ekselence e Vazhdueshme</h4>
+                                <p>Vleresuar nga klientet tane</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div>
+                                <h4>Staf Mikprites</h4>
+                                <p>Trajnuar per sherbim te shkelqyer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu" id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Menyja Jone</h2>
+                <p>Shijoni specialitetet tona te pergatitura me kujdes</p>
+            </div>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">Te Gjitha</button>
+                <button class="category-btn" data-category="appetizers">Antipasto</button>
+                <button class="category-btn" data-category="mains">Vakra Kryesore</button>
+                <button class="category-btn" data-category="desserts">Desert</button>
+                <button class="category-btn" data-category="drinks">Pije</button>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Tave Prizreni">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Tave</h3>
+                            <div class="menu-item-price">12.50€</div>
+                        </div>
+                        <p class="menu-item-desc">Mish viçi me patellxhane, speca dhe domate te pergatitur ne menyre tradicionale.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="images/supe.jpg" alt="Supe">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Supe</h3>
+                            <div class="menu-item-price">8.00€</div>
+                        </div>
+                        <p class="menu-item-desc">Specialitet tradicional i pergatitur me kujdes te veçante.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Sallate e fresket">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Sallate e Fresket</h3>
+                            <div class="menu-item-price">5.50€</div>
+                        </div>
+                        <p class="menu-item-desc">Perberes te fresket sezonale me uthull balsamik dhe vaj ulliri.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Krem Karamele">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Krem Karamele</h3>
+                            <div class="menu-item-price">4.50€</div>
+                        </div>
+                        <p class="menu-item-desc">embelsire tradicionale e pergatitur me fije pete, arra dhe sherbet.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D3D&auto=format&fit=crop&w=1470&q=80" alt="Jani me Fasule">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Jani me Fasule</h3>
+                            <div class="menu-item-price">7.50€</div>
+                        </div>
+                        <p class="menu-item-desc">Fasule te zier ne menyre tradicionale me mish thelbi dhe ereza.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Raki Dardane">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Raki Dardane</h3>
+                            <div class="menu-item-price">3.50€</div>
+                        </div>
+                        <p class="menu-item-desc">Raki tradicionale e bere nga dardha te perzgjedhura, prodhim lokal.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="menu.html" class="btn">Shiko Te Gjithe Menune</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galeria Jone</h2>
+                <p>Hapesira jone dhe gatimet tona te shijshme</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Hapesira e restorantit">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Kuzhina">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Tave Prizreni">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/supe.jpg" alt="Supe">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554679665-f5537f187268?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Ambienti">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Jani me Fasule">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="gallery.html" class="btn">Shiko Me Shume Foto</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Çfare Thone Klientet Tane</h2>
+                <p>Opinione te ndara nga vizitoret tane</p>
+            </div>
+            <div class="testimonials-container">
+                <div class="testimonial">
+                    <p class="testimonial-text">"Nje nga restorantet me te mira ku kam ngrene! Gatimet tradicionale te pergatitura ne menyre te shkelqyer dhe staf shume mikprites. Do te kthehem patjeter!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Anita Krasniqi">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Anita Krasniqi</h4>
+                            <p>Kliente e kenaqur</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"Ambienti eshte i mrekullueshem dhe ushqimi ka shije te vertete tradicionale. Rekomandoj per çdo rast!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Agim Berisha">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Agim Berisha</h4>
+                            <p>Klient i kenaqur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="section reservation" id="reservation">
+        <div class="container">
+            <div class="reservation-container">
+                <div class="reservation-info">
+                    <h2 style="color: brown">Rezervoni Tavolinen Tuaj</h2>
+                    <p style="color: brown">Sigurohuni qe te keni vendin tuaj te preferuar duke rezervuar paraprakisht. Ne ofrojme ambiente te rehatshme per çdo rast, nga darka romantike deri te festimet familjare.</p>
+                    <div class="reservation-features">
+                        <div class="reservation-feature">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4 style="color: brown">Orari i Hapur</h4>
+                                <p style="color: brown">E Hene - E Diel: 10:00 - 23:00</p>
+                            </div>
+                        </div>
+                        <div class="reservation-feature">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4 style="color: brown">Telefoni</h4>
+                                <p style="color: brown">+383 49 123 456</p>
+                            </div>
+                        </div>
+                        <div class="reservation-feature">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4 style="color: brown">Kapaciteti</h4>
+                                <p style="color: brown">Deri ne 100 persona</p>
+                            </div>
+                        </div>
+                        <div class="reservation-feature">
+                            <i class="fas fa-music"></i>
+                            <div>
+                                <h4 style="color: brown">Muzike e Gjalle</h4>
+                                <p style="color: brown">E Premte dhe te Shtuna</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reservation-form">
+                    <form id="reservationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Emri i Plote</label>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="Shkruani emrin tuaj" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefoni</label>
+                                <input type="tel" id="phone" name="phone" class="form-control" placeholder="Shkruani numrin tuaj" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Data</label>
+                                <input type="date" id="date" name="date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Koha</label>
+                                <input type="time" id="time" name="time" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests">Numri i Personave</label>
+                                <select id="guests" name="guests" class="form-control" required>
+                                    <option value="" disabled selected>Zgjidhni numrin</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 Persona</option>
+                                    <option value="3">3 Persona</option>
+                                    <option value="4">4 Persona</option>
+                                    <option value="5">5+ Persona</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="occasion">Rasti (Opsionale)</label>
+                                <select id="occasion" name="occasion" class="form-control">
+                                    <option value="" selected>Asnje rast i veçante</option>
+                                    <option value="birthday">Ditelindje</option>
+                                    <option value="anniversary">Pervjetor</option>
+                                    <option value="business">Takim Biznesi</option>
+                                    <option value="other">Tjeter</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mesazh Shtese (Opsionale)</label>
+                            <textarea id="message" name="message" class="form-control" rows="3" placeholder="Shkruani mesazhin tuaj ketu..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-secondary" style="width: 100%;">Rezervo Tani</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Restorant Elira</h3>
+                    <p>Shijoni kuzhinen tradicionale te Suharekes ne nje ambient te rehatshem dhe mikprites.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Lidhje te Shpejta</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Kryefaqja</a></li>
+                        <li><a href="about.html">Rreth Nesh</a></li>
+                        <li><a href="menu.html">Menyja</a></li>
+                        <li><a href="gallery.html">Galeria</a></li>
+                        <li><a href="reservation.html">Rezervim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Orari i Hapur</h3>
+                    <ul class="footer-links">
+                        <li>E Hene - E Enjte: 10:00 - 23:00</li>
+                        <li>E Premte - E Shtune: 10:00 - 23:00</li>
+                        <li>E Diel: 10:00 - 23:00</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Lajmet e Fundit</h3>
+                    <p>Abonohuni ne newsletter-in tone per te marre oferta ekskluzive dhe lajme te reja.</p>
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Emaili juaj" required>
+                        </div>
+                        <button type="submit" class="btn">Abonohu</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                 <p style="font-size: 20px;">Restorant Elira @<script>document.write(new Date().getFullYear())</script></p>
+            </div>
+        </div>
+    </footer>
+
+  
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img">
+            <button class="lightbox-close" id="lightbox-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    
+    <div class="toast" id="toast">
+        <p>Rezervimi u krye me sukses! Do t'ju kontaktojme se shpejti.</p>
+    </div>
+
+    <!-- AI -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-robot"></i>
+            <div class="notification">AI</div>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h3>Asistenti Virtual i Elira</h3>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    Pershendetje! Une jam asistenti virtual i Restorantit Elira. Si mund t'ju ndihmoj sot?
+                    <div class="quick-replies">
+                        <div class="quick-reply" data-reply="Orari i hapur">Orari i hapur</div>
+                        <div class="quick-reply" data-reply="Menyja">Menyja</div>
+                        <div class="quick-reply" data-reply="Rezervim">Rezervim</div>
+                        <div class="quick-reply" data-reply="Lokacioni">Lokacioni</div>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Shkruani mesazhin tuaj...">
+                <button id="chatbotSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- End of AI -->
+
+    <script src="js/script.js"></script>
+    <script src="js/ai.js"></script>
+
+
+</body>
+</html>

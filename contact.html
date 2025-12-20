@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakti - Restorant Elira</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/ai.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">EL</div>
+                <div class="logo-text">Restorant <span>Elira</span></div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Kryefaqja</a>
+                <a href="about.html">Rreth Nesh</a>
+                <a href="menu.html">Menyja</a>
+                <a href="gallery.html">Galeria</a>
+                <a href="reservation.html">Rezervim</a>
+                <a href="contact.html" class="active">Kontakti</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Na Kontaktoni</h1>
+            <p>Jemi këtu për t'ju shërbyer me kujdesin dhe mikpritjen më të mirë</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Na Gjeni Këtu</h2>
+                <p>Ne jemi të hapur për të dëgjuar nga ju dhe për t'iu përgjigjur çdo pyetjeje</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Informacionet e Kontaktit</h3>
+                    <p>Restorant Elira ndodhet në qendër të qytetit, me akses të lehtë dhe parking falas për klientët tanë. Presim me shërbim të shkëlqyer dhe gatime të shijshme.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Adresa Jonë</h4>
+                                <p>Rruga e Dëshmorëve, Nr. 45<br>Suharekë, Kosovë</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Telefoni</h4>
+                                <p>+383 49 123 456<br>+383 45 789 012</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@restorantelira.com<br>rezervime@restorantelira.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Orari i Hapur</h4>
+                                <p>E Hënë - E Diel: 10:00 - 23:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="business-hours">
+                        <h4>Orari i Detajuar</h4>
+                        <ul class="hours-list">
+                            <li>
+                                <span class="day">E Hënë - E Enjte</span>
+                                <span class="time">10:00 - 23:00</span>
+                            </li>
+                            <li>
+                                <span class="day">E Premte - E Shtunë</span>
+                                <span class="time">10:00 - 23:00</span>
+                            </li>
+                            <li>
+                                <span class="day">E Diel</span>
+                                <span class="time">10:00 - 23:00</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="social-contact">
+                        <h4>Na Ndiqni në Rrjetet Sociale</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Dërgoni Një Mesazh</h3>
+                    <p>Plotësoni formularin më poshtë dhe ne do t'ju kontaktojmë sa më shpejt të jetë e mundur.</p>
+                    
+                    <div class="success-message" id="successMessage" style="display: none;">
+                        <i class="fas fa-check-circle"></i> Faleminderit për mesazhin tuaj! Do t'ju kontaktojmë së shpejti.
+                    </div>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Emri i Plotë *</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Shkruani emrin tuaj" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Emaili *</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Shkruani emailin tuaj" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Telefoni</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" placeholder="Shkruani numrin e telefonit">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subjekti *</label>
+                            <select id="subject" name="subject" class="form-control" required>
+                                <option value="" disabled selected>Zgjidhni një subjekt</option>
+                                <option value="reservation">Rezervim</option>
+                                <option value="question">Pyetje</option>
+                                <option value="complaint">Ankim</option>
+                                <option value="compliment">Kompliment</option>
+                                <option value="other">Tjetër</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mesazhi *</label>
+                            <textarea id="message" name="message" class="form-control" placeholder="Shkruani mesazhin tuaj këtu..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Dërgo Mesazhin
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2949.4564071272693!2d20.826389!3d42.358056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13548d4c76d6d4e9%3A0x5b73c6b5c17f4e4d!2sSuharek%C3%AB!5e0!3m2!1sen!2s!4v1694702233743!5m2!1sen!2s" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" style="background: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pyetjet e Shpeshta</h2>
+                <p>Përgjigjet për pyetjet më të shpeshta nga klientët tanë</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>A keni parking për klientët?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Po, ofrojmë parking falas për klientët tanë në zonën e restorantit. Parkingu ka kapacitet për deri në 20 automjete.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>A pranoni rezervime për grupe të mëdha?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Po, pranojmë rezervime për grupe deri në 50 persona. Për grupe më të mëdha, ju lutemi na kontaktoni direkt për të diskutuar mundësitë.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>A ofroni opsione vegane në menynë tuaj?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Po, kemi disa opsione vegane në menynë tonë. Gjithashtu, kuzhinieri ynë mund të përgatisë pjata speciale sipas kërkesave tuaja me porosi paraprake.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>A mund të organizojmë një event privat në restorantin tuaj?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutisht! Ofertojmë hapësirë private për evente si dasma, ditëlindje, takime biznesi dhe më shumë. Na kontaktoni për më shumë detaje dhe çmime.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Restorant Elira</h3>
+                    <p>Shijoni kuzhinën tradicionale të Suharekës në një ambient të rehatshëm dhe mikpritës.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Lidhje të Shpejta</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Kryefaqja</a></li>
+                        <li><a href="about.html">Rreth Nesh</a></li>
+                        <li><a href="menu.html">Menyja</a></li>
+                        <li><a href="gallery.html">Galeria</a></li>
+                        <li><a href="reservation.html">Rezervim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Orari i Hapur</h3>
+                    <ul class="footer-links">
+                        <li>E Hënë - E Enjte: 10:00 - 23:00</li>
+                        <li>E Premte - E Shtunë: 10:00 - 23:00</li>
+                        <li>E Diel: 10:00 - 23:00</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Lajmet e Fundit</h3>
+                    <p>Abonohuni në newsletter-in tonë për të marrë oferta ekskluzive dhe lajme të reja.</p>
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Emaili juaj" required>
+                        </div>
+                        <button type="submit" class="btn">Abonohu</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p style="font-size: 20px;">Restorant Elira  @<script>document.write(new Date().getFullYear())</script></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-robot"></i>
+            <div class="notification">AI</div>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h3>Asistenti Virtual i Elira</h3>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    Pershendetje! Une jam asistenti virtual i Restorantit Elira. Si mund t'ju ndihmoj sot?
+                    <div class="quick-replies">
+                        <div class="quick-reply" data-reply="Orari i hapur">Orari i hapur</div>
+                        <div class="quick-reply" data-reply="Menyja">Menyja</div>
+                        <div class="quick-reply" data-reply="Rezervim">Rezervim</div>
+                        <div class="quick-reply" data-reply="Lokacioni">Lokacioni</div>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Shkruani mesazhin tuaj...">
+                <button id="chatbotSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+   <!-- End of AI -->
+
+    <script src="js/script.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/ai.js"></script>
+</body>
+</html>

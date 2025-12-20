@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rezervim - Restorant Elira</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reservation.css">
+    <link rel="stylesheet" href="css/ai.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">EL</div>
+                <div class="logo-text">Restorant <span>Elira</span></div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Kryefaqja</a>
+                <a href="about.html">Rreth Nesh</a>
+                <a href="menu.html">Menyja</a>
+                <a href="gallery.html">Galeria</a>
+                <a href="reservation.html" class="active">Rezervim</a>
+                <a href="contact.html">Kontakti</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Reservation Hero Section -->
+    <section class="reservation-hero">
+        <div class="container">
+            <h1>Rezervoni Tavolinën Tuaj</h1>
+            <p>Sigurohuni që të keni vendin tuaj të preferuar duke rezervuar paraprakisht</p>
+        </div>
+    </section>
+
+    <section class="section reservation" id="reservation">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: brown; font-size: 40px">Bëni Rezervimin</h2>
+                <p style="color: brown">Plotësoni formularin më poshtë për të rezervuar tavolinën tuaj</p>
+            </div>
+
+            <!-- Reservation Notes -->
+            <div class="reservation-notes">
+                <div class="note-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Orari i rezervimeve: 11:00 - 23:00</span>
+                </div>
+                <div class="note-item">
+                    <i class="fas fa-calendar"></i>
+                    <span>Rezervimet mund të bëhen deri në 1 muaj paraprakisht</span>
+                </div>
+                <div class="note-item">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <span>Të gjitha fushat e shënuara me * janë të detyrueshme</span>
+                </div>
+            </div>
+
+            <div class="reservation-container">
+                <!-- ANA E MAJTË – INFO -->
+                <div class="reservation-info">
+                    <h3>Pse të Rezervoni Me Ne?</h3>
+                    <p style="color: brown">Ne ofrojmë ambiente të rehatshme për çdo rast - nga darka romantike deri te festimet familjare.</p>
+
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Orari i Hapur</h4>
+                                <p>E Hënë - E Diel: 10:00 - 23:00</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Telefoni</h4>
+                                <p>+383 49 123 456</p>
+                                <p>+383 45 789 012</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Kapacitet</h4>
+                                <p>Deri në 50 persona për evente private</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-parking"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Parking Falas</h4>
+                                <p>Parking i sigurt për klientët tanë</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="special-notes">
+                        <h4>Shënime të Rëndësishme</h4>
+                        <ul>
+                            <li>Rezervimet konfirmohen brenda 2 orëve</li>
+                            <li>Për anulim, ju lutemi na njoftoni të paktën 2 orë paraprakisht</li>
+                            <li>Për grupe më të mëdha se 8 persona, na kontaktoni direkt</li>
+                            <li>Rezervimet janë të vlefshme për 15 minuta pas orës së caktuar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- ANA E DJATHTË – FORMULARI -->
+                <div class="reservation-form-container">
+                    <div class="reservation-form">
+                        <form id="reservationForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Emri i Plotë *</label>
+                                    <input type="text" id="name" name="name" class="form-control" placeholder="Shkruani emrin tuaj" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Emaili *</label>
+                                    <input type="email" id="email" name="email" class="form-control" placeholder="Shkruani emailin tuaj" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Telefoni *</label>
+                                    <input type="tel" id="phone" name="phone" class="form-control" placeholder="Shkruani numrin tuaj" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="guests">Numri i Personave *</label>
+                                    <select id="guests" name="guests" class="form-control" required>
+                                        <option value="" disabled selected>Zgjidhni numrin</option>
+                                        <option value="1">1 Person</option>
+                                        <option value="2">2 Persona</option>
+                                        <option value="3">3 Persona</option>
+                                        <option value="4">4 Persona</option>
+                                        <option value="5">5 Persona</option>
+                                        <option value="6">6 Persona</option>
+                                        <option value="7">7 Persona</option>
+                                        <option value="8">8 Persona</option>
+                                        <option value="9">9+ Persona</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">Data *</label>
+                                    <input type="date" id="date" name="date" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="time">Koha *</label>
+                                    <input type="time" id="time" name="time" class="form-control" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="occasion">Rasti (Opsionale)</label>
+                                <select id="occasion" name="occasion" class="form-control">
+                                    <option value="" selected>Asnjë rast i veçantë</option>
+                                    <option value="birthday">Ditëlindje</option>
+                                    <option value="anniversary">Përvjetor</option>
+                                    <option value="business">Takim Biznesi</option>
+                                    <option value="date">Takim Romantik</option>
+                                    <option value="family">Takim Familjar</option>
+                                    <option value="other">Tjetër</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferences">Preferenca të Veçanta (Opsionale)</label>
+                                <select id="preferences" name="preferences" class="form-control">
+                                    <option value="" selected>Asnjë preferencë</option>
+                                    <option value="window">Tavolinë pranë dritares</option>
+                                    <option value="quiet">Zonë e qetë</option>
+                                    <option value="garden">Zonë e jashtme</option>
+                                    <option value="private">Zonë private</option>
+                                </select>
+                                <small class="form-text">Zgjidhni një opsion</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Mesazh Shtesë (Opsionale)</label>
+                                <textarea id="message" name="message" class="form-control" rows="4" placeholder="Shkruani mesazhin tuaj këtu... (alergji, kërkesa të veçanta, etj.)"></textarea>
+                            </div>
+
+                            <!-- Hidden për menynë & pagesën -->
+                            <input type="hidden" id="menuSummary" name="menuSummary">
+                            <input type="hidden" id="menuTotal" name="menuTotal">
+                            <input type="hidden" id="paymentMethod" name="paymentMethod">
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-calendar-check"></i> Rezervo Tani
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksioni i Menusë dhe Pagesës -->
+    <section class="reservation-table-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: brown; font-size: 40px">Menyja dhe Pagesa</h2>
+                <p style="color: brown">Zgjidhni produktet nga menyja dhe zgjidhni mënyrën e pagesës</p>
+            </div>
+
+            <div class="reservation-menu-wrapper">
+                <div class="table-wrapper">
+                    <table class="reservation-menu-table">
+                        <thead>
+                            <tr>
+                                <th>Zgjidh</th>
+                                <th>Foto</th>
+                                <th>Produkti</th>
+                                <th>Përshkrimi</th>
+                                <th>Çmimi</th>
+                                <th>Sasia</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="menu-row" data-id="1" data-name="Tavë Tradicionale" data-price="12.00">
+                                <td>
+                                    <label class="menu-select-label">
+                                        <input type="checkbox" class="menu-select">
+                                        Zgjidh
+                                    </label>
+                                </td>
+                                <td class="menu-thumb">
+                                    <img src="images/Tavë tradicionale me mish viçi, patëllxhanë dhe speca të ëmbël.jpg" alt="Tavë Tradicionale">
+                                </td>
+                                <td>Tavë Tradicionale</td>
+                                <td>Tavë tradicionale me mish viçi, patëllxhanë dhe speca të ëmbël</td>
+                                <td>€12.00</td>
+                                <td>
+                                    <input type="number" class="menu-qty" value="1" min="1" max="10" disabled>
+                                </td>
+                                <td class="menu-line-total">€0.00</td>
+                            </tr>
+                            <tr class="menu-row" data-id="2" data-name="Jani me Fasule" data-price="8.00">
+                                <td>
+                                    <label class="menu-select-label">
+                                        <input type="checkbox" class="menu-select">
+                                        Zgjidh
+                                    </label>
+                                </td>
+                                <td class="menu-thumb">
+                                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Jani me Fasule">
+                                </td>
+                                <td>Jani me Fasule</td>
+                                <td>Fasule të zier në mënyrë tradicionale me mish thelbi dhe erëza</td>
+                                <td>€8.00</td>
+                                <td>
+                                    <input type="number" class="menu-qty" value="1" min="1" max="10" disabled>
+                                </td>
+                                <td class="menu-line-total">€0.00</td>
+                            </tr>
+                            <tr class="menu-row" data-id="3" data-name="Sallatë e Shtëpisë" data-price="5.00">
+                                <td>
+                                    <label class="menu-select-label">
+                                        <input type="checkbox" class="menu-select">
+                                        Zgjidh
+                                    </label>
+                                </td>
+                                <td class="menu-thumb">
+                                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Sallatë e Shtëpisë">
+                                </td>
+                                <td>Sallatë e Shtëpisë</td>
+                                <td>Sallatë e freskët me domate, tranguj, speca, qepë dhe djathë feta</td>
+                                <td>€5.00</td>
+                                <td>
+                                    <input type="number" class="menu-qty" value="1" min="1" max="10" disabled>
+                                </td>
+                                <td class="menu-line-total">€0.00</td>
+                            </tr>
+                            <tr class="menu-row" data-id="4" data-name="Bakllava" data-price="4.00">
+                                <td>
+                                    <label class="menu-select-label">
+                                        <input type="checkbox" class="menu-select">
+                                        Zgjidh
+                                    </label>
+                                </td>
+                                <td class="menu-thumb">
+                                    <img src="images/Bakllava.jpeg" alt="Bakllava">
+                                </td>
+                                <td>Bakllava</td>
+                                <td>Ëmbëlsirë e ëmbël me shtresa të holla të brumit, arra dhe sherbet</td>
+                                <td>€4.00</td>
+                                <td>
+                                    <input type="number" class="menu-qty" value="1" min="1" max="10" disabled>
+                                </td>
+                                <td class="menu-line-total">€0.00</td>
+                            </tr>
+                            <tr class="menu-row" data-id="5" data-name="Raki Lokal" data-price="3.00">
+                                <td>
+                                    <label class="menu-select-label">
+                                        <input type="checkbox" class="menu-select">
+                                        Zgjidh
+                                    </label>
+                                </td>
+                                <td class="menu-thumb">
+                                    <img src="images/rakit.webp" alt="Raki Lokal">
+                                </td>
+                                <td>Raki Lokal</td>
+                                <td>Raki tradicionale e bërë nga frutat e zonës</td>
+                                <td>€3.00</td>
+                                <td>
+                                    <input type="number" class="menu-qty" value="1" min="1" max="10" disabled>
+                                </td>
+                                <td class="menu-line-total">€0.00</td>
+                            </tr>
+                            <tr class="menu-row" data-id="6" data-name="Supë Krem me Kërpudha" data-price="4.00">
+                                <td>
+                                    <label class="menu-select-label">
+                                        <input type="checkbox" class="menu-select">
+                                        Zgjidh
+                                    </label>
+                                </td>
+                                <td class="menu-thumb">
+                                    <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Supë Krem me Kërpudha">
+                                </td>
+                                <td>Supë Krem me Kërpudha</td>
+                                <td>Supë e kremtë me kërpudha të freskëta dhe erëza</td>
+                                <td>€4.00</td>
+                                <td>
+                                    <input type="number" class="menu-qty" value="1" min="1" max="10" disabled>
+                                </td>
+                                <td class="menu-line-total">€0.00</td>
+                            </tr>
+                            <tr class="menu-row" data-id="7" data-name="Trileçe" data-price="4.50">
+                                <td>
+                                    <label class="menu-select-label">
+                                        <input type="checkbox" class="menu-select">
+                                        Zgjidh
+                                    </label>
+                                </td>
+                                <td class="menu-thumb">
+                                    <img src="images/Trileqe.jpg" alt="Trileçe">
+                                </td>
+                                <td>Trileçe</td>
+                                <td>Ëmbëlsirë me tre lloje qumështi dhe karamel</td>
+                                <td>€4.50</td>
+                                <td>
+                                    <input type="number" class="menu-qty" value="1" min="1" max="10" disabled>
+                                </td>
+                                <td class="menu-line-total">€0.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Totali dhe Butonat e Pagesës -->
+                <div class="menu-total-box">
+                    <h4>Totali i Përgjithshëm</h4>
+                    <span id="menuGrandTotal">€0.00</span>
+                    <p class="menu-total-note">Pagesa do të kryhet në restorant ose me transfer bankar</p>
+                </div>
+
+                <div class="payment-buttons">
+                    <button type="button" class="btn btn-success payment-btn" data-type="cash">
+                        <i class="fas fa-money-bill-wave"></i> Paguaj Cash në Restorant
+                    </button>
+                    <button type="button" class="btn btn-success payment-btn" data-type="bank">
+                        <i class="fas fa-university"></i> Paguaj me Bankë
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulari i Pagesës Bankare (i fshehur fillimisht) -->
+    <div id="bankPaymentForm" style="display: none;">
+        <div class="reservation-form-container">
+            <h3 style="color: #27ae60; margin-bottom: 20px; text-align: center;">
+                <i class="fas fa-university"></i> Formulari i Pagesës Bankare
+            </h3>
+            
+            <form id="bankPaymentFormContent">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bankName">Emri i Bankës *</label>
+                        <input type="text" id="bankName" name="bankName" class="form-control" placeholder="Shkruani emrin e bankës" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="accountNumber">Numri i Llogarisë *</label>
+                        <input type="text" id="accountNumber" name="accountNumber" class="form-control" placeholder="Shkruani numrin e llogarisë" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="accountHolder">Emri i Mbajtësit të Llogarisë *</label>
+                        <input type="text" id="accountHolder" name="accountHolder" class="form-control" placeholder="Shkruani emrin e mbajtësit" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="amount">Shuma për Pagesë *</label>
+                        <input type="text" id="amount" name="amount" class="form-control" readonly>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="paymentReference">Referenca e Pagesës *</label>
+                    <input type="text" id="paymentReference" name="paymentReference" class="form-control" placeholder="Shkruani referencën e pagesës" required>
+                    <small class="form-text">Përdorni emrin tuaj si referencë për pagesë</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="bankMessage">Mesazh Shtesë (Opsionale)</label>
+                    <textarea id="bankMessage" name="bankMessage" class="form-control" rows="3" placeholder="Shkruani mesazh shtesë për pagesën..."></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-success btn-block">
+                            <i class="fas fa-check-circle"></i> Konfirmo Pagesën Bankare
+                        </button>
+                    </div>
+                    <div class="form-group">
+                        <button type="button" id="cancelBankPayment" class="btn btn-primary btn-block">
+                            <i class="fas fa-times"></i> Anulo
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <div style="background: #e8f4fd; padding: 15px; border-radius: 8px; margin-top: 20px;">
+                <h4 style="color: #3498db; margin-top: 0;">Informacion për Pagesën Bankare:</h4>
+                <p><strong>Emri i Bankës:</strong> Banka e Suharekës</p>
+                <p><strong>Numri i Llogarisë:</strong> 123-456-789</p>
+                <p><strong>Emri i Llogarisë:</strong> Restorant Elira</p>
+                <p><strong>SWIFT/BIC:</strong> BKSUSHK</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle toast-icon"></i>
+            <div class="toast-message">
+                <h4>Rezervimi u Krye me Sukses!</h4>
+                <p>Do t'ju kontaktojmë së shpejti për konfirmim.</p>
+            </div>
+            <button class="toast-close" id="toastClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Restorant Elira</h3>
+                    <p>Shijoni kuzhinën tradicionale të Suharekës në një ambient të rehatshëm dhe mikpritës.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Lidhje të Shpejta</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Kryefaqja</a></li>
+                        <li><a href="about.html">Rreth Nesh</a></li>
+                        <li><a href="menu.html">Menyja</a></li>
+                        <li><a href="gallery.html">Galeria</a></li>
+                        <li><a href="reservation.html">Rezervim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Orari i Hapur</h3>
+                    <ul class="footer-links">
+                        <li>E Hënë - E Enjte: 10:00 - 23:00</li>
+                        <li>E Premte - E Shtunë: 10:00 - 23:00</li>
+                        <li>E Diel: 10:00 - 23:00</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Kontakti</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Rruga e Dëshmorëve, Nr. 45</li>
+                        <li><i class="fas fa-phone"></i> +383 49 123 456</li>
+                        <li><i class="fas fa-envelope"></i> info@restorantsuhareke.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                 <p style="font-size: 20px;">Restorant Elira @<script>document.write(new Date().getFullYear())</script></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI -->
+     <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-robot"></i>
+            <div class="notification">AI</div>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h3>Asistenti Virtual i Elira</h3>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    Pershendetje! Une jam asistenti virtual i Restorantit Elira. Si mund t'ju ndihmoj sot?
+                    <div class="quick-replies">
+                        <div class="quick-reply" data-reply="Orari i hapur">Orari i hapur</div>
+                        <div class="quick-reply" data-reply="Menyja">Menyja</div>
+                        <div class="quick-reply" data-reply="Rezervim">Rezervim</div>
+                        <div class="quick-reply" data-reply="Lokacioni">Lokacioni</div>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Shkruani mesazhin tuaj...">
+                <button id="chatbotSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- End of AI-->
+
+    <script src="js/script.js"></script>
+    <script src="js/reservation.js"></script>
+    <script src="js/ai.js"></script>
+</body>
+</html>
